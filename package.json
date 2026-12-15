@@ -1,17 +1,17 @@
 {
-  "name": "@rennzsync/baileys",
+  "name": "princebailey",
   "type": "module",
-  "version": "10.7.4",
-  "description": "renz/baileys — WhatsApp Multi-Device library rebased @whiskeysockets/baileys 7.0.0-rc14, using the original libsignal (GPL-3.0) Signal Protocol engine. Maintained by RennZSync. Focus: multimedia WhatsApp bots, low RAM footprint.",
+  "version": "10.7.5",
+  "description": "PRINCE Baileys — WhatsApp Multi-Device library based on Baileys 7.0.0-rc14, with multimedia utilities, interactive messages and memory-conscious defaults.",
   "license": "MIT",
-  "author": "RennZSync (https://github.com/RennZSync)",
-  "homepage": "https://github.com/RennZSync/baileys#readme",
+  "author": "PRINCE TECH",
+  "homepage": "https://github.com/majidishaweji602-a11y/princebailey#readme",
   "bugs": {
-    "url": "https://github.com/RennZSync/baileys/issues"
+    "url": "https://github.com/majidishaweji602-a11y/princebailey/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RennZSync/baileys.git"
+    "url": "git+https://github.com/majidishaweji602-a11y/princebailey.git"
   },
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -22,18 +22,18 @@
   "scripts": {
     "build:proto": "pbjs -t static-module -w es6 -o WAProto/index.js WAProto/WAProto.proto && pbts -o WAProto/index.d.ts WAProto/index.js && node WAProto/fix-imports.js",
     "build": "npm run build:proto",
-    "test": "node --test tests/**/*.test.mjs"
+    "test": "node --test"
   },
   "keywords": [
-    "renz",
+    "prince",
+    "princebailey",
     "baileys",
     "whatsapp",
     "whatsapp-api",
     "whatsapp-bot",
     "multi-device",
-    "bot",
-    "automation",
-    "multimedia"
+    "multimedia",
+    "interactive-messages"
   ],
   "dependencies": {
     "@cacheable/node-cache": "^1.4.0",
